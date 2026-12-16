@@ -1,0 +1,15 @@
+{
+  "id": "paseo-plugin-bots",
+  "name": "Raft Bots",
+  "description": "Persistent AI coworkers with Slack-like channels, @mentions, managed long-running background jobs, reminders, and stuck-turn recovery.",
+  "translations": {
+    "zh-CN": {
+      "name": "Raft Bots 协作助手",
+      "description": "仿 Raft 协作体验的常驻 Bot 插件：支持多 Bot 主题频道、@点名异步接力、后台常驻进程托管、自主定时提醒与卡死急停。"
+    }
+  },
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.20.0"
+  }
+}
